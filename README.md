@@ -14,7 +14,7 @@ Reproducible pipeline (Google Colab + pandas) that profiles, cleans and reports 
 | Data model (ER diagram) | `diagrams/lending_club_data_model.png` |
 | Data dictionary | `DATA_DICTIONARY.md`, `full_data_dictionary_145_columns.xlsx` / `.csv` |
 | Fill rate report | `reports/Fill_Rate_Report.docx`, `outputs/fill_rate_report.csv` |
-| Cleaned dataset | `data/processed/clean_loans.parquet` |
+| Cleaned dataset | `data/processed/clean_loans.parquet.zip` |
 | Data cleaning summary and cleanliness report | `outputs/data_cleaning_summary.csv`, `reports/Data_Cleanliness_Report.docx` |
 | Report A - Payable assessment | `outputs/payable_assessment.zip` (full), `outputs/payable_assessment_sample.csv` (first 1,000 rows) |
 | Report B - Monthly avg disbursement | `outputs/monthly_avg_disbursement.csv` |

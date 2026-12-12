@@ -1,0 +1,7 @@
+metric,value
+source_records,2260668.0
+duplicate_rows_removed,0.0
+invalid_mandatory_records_quarantined,0.0
+records_retained,2260668.0
+retained_but_income_not_assessable,1671.0
+data_cleanliness_pct,100.0
